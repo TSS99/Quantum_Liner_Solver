@@ -1,4 +1,4 @@
-# quntum_linear_solver
+# quantum_linear_solver
 This is an implementation of HHL algorithm for solving 4 by 4 linear systems. 
 
 The quantum circuit is proposed by Cao et. al. 
